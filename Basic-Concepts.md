@@ -1,7 +1,6 @@
 # Basic Concepts
 
-## Workspaces
-The Developer's Toolkit
+## Workspaces - The Developer's Toolkit
 
 A workspace is the collection of tools, configurations, and resources that a developer uses to write, test, and debug code. It includes everything needed to develop an application from the developer's perspective.
 
@@ -16,7 +15,18 @@ A workspace is the collection of tools, configurations, and resources that a dev
 The primary purpose of a workspace is to provide a developer with a personalised and optimised setup for writing and testing code. It ensures that the developer has all the necessary tools and configurations at their fingertips, enabling a smooth and efficient coding process.
 
 
-## Environments
+## Environments - The Application's Ecosystem
+
+An environment, on the other hand, is a set of dependent services and infrastructure that the application needs to run. It includes external systems and services that the application interacts with during its operation.
+
+#### Environment Components:
+- **Databases:** Relational or NoSQL databases required for storing application data.
+- **APIs:** External or internal APIs that the application consumes.
+- **Messaging Services:** Queues or messaging systems like RabbitMQ or Kafka.
+- **External Services:** Third-party services such as authentication providers, payment gateways, or cloud storage.
+- **Network Configurations:** Networking settings and connections required to access these services.
+
+The purpose of an environment is to provide the necessary context and support for the application to run correctly. It stimulates the production setup, ensuring that all dependencies and integrations are available for the application to function as intended.
 
 ## Development Inner Loop
 
