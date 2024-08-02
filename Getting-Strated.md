@@ -15,7 +15,11 @@ Attach your cluster in infrastructure section of Kloudlite dashboard by providin
 
 Follow the instructions to attach the cluster
 
-<img width="790" alt="attach-cluster-2" src="https://github.com/user-attachments/assets/c3d50de1-5838-40b3-b7b1-c49dccf465b5">
+
+![highq](https://github.com/user-attachments/assets/4e3a8d91-d5d1-4ee3-8e60-413459c2c742)
+
+
+
 
 Above instructions will help you install the Kloudlite agent on your cluster and connect it to Kloudlite. Once connected 
 it will come online.
