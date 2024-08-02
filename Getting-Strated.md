@@ -8,14 +8,16 @@ set up your workspace to access and intercept services of the environment.
 
 <br />
 
-<Steps>
 ### Attach Your Cluster
 
 Attach your cluster in infrastructure section of Kloudlite dashboard by providing the cluster name and visibility.
-<img src="/attach-cluster-1.png" alt="" className="wb-p-3xl wb-mt-3xl wb-bg-white" />
+
+<img width="606" alt="attach-cluster-1" src="https://github.com/user-attachments/assets/9d52492d-4022-4496-b0aa-f11824493e9d">
 
 Follow the instructions to attach the cluster
-<img src="/attach-cluster-2.png" alt="" className="wb-p-3xl wb-mt-3xl wb-bg-white" />
+
+<img width="790" alt="attach-cluster-2" src="https://github.com/user-attachments/assets/c3d50de1-5838-40b3-b7b1-c49dccf465b5">
+
 Above instructions will help you install the Kloudlite agent on your cluster and connect it to Kloudlite. Once connected 
 it will come online.
 
@@ -28,7 +30,7 @@ run wireguard and intercept services.
 Create a new environment in Kloudlite by providing an environment name and the cluster 
 reference.
 
-<img src="/create-environment.png" alt="" className="wb-p-3xl wb-mt-3xl wb-bg-white" />
+<img width="601" alt="create-environment" src="https://github.com/user-attachments/assets/ad6f9ce7-c8f1-40a8-8cf4-ca1132b3d0a7">
 
 #### Once environment is created you can 
 - Create applications
@@ -46,11 +48,14 @@ It provides a set of commands to manage workspaces and access environments.
 ```bash
 curl 'https://kl.kloudlite.io/kloudlite/kl!?select=kl' | bash
 ```
+
 ##### Login to Kloudlite
 ```bash
 kl auth login
 ```
+
 For detailed guide you can refer to [kl repository](https://github.com/kloudlite/kl)
+
 <br />
 
 ### Set Up Your Workspace
@@ -66,9 +71,8 @@ kl init
 
 You will be prompted to select kloudlite account and the default environment this workspace will connect to. Once selected, a `kl.yml` file with the environment details will be created.
 
-
-
 > **Note:** Ensure that you have configs and secrets added to the environment before adding them to the local workspace.
+
 ##### You can now add necessary configs, secrets, from the environment to the local workspace with the following commands:
 
 ```bash
@@ -91,15 +95,14 @@ kl add config-mount <file-path>
 ```bash
 kl pkg add nvim
 ```
+
 > **Note:** You can search for available packages using `kl pkg search <package-name>` or from [nixhub.io](https://www.nixhub.io/)
 
 <br />
 
 ### Access & Intercept Environment
 
-
 As we have configured our workspace you can start and connect to your workspace
-
 
 ##### You can start and access workspace (development container) using the following command:
 ```bash
@@ -128,8 +131,6 @@ intercepted and redirected to the local port.
 ```bash
 kl intercept stop
 ```
-
-</Steps>
 
 **For more detailed explanation check reference guide [here](/reference-guide)**
 
