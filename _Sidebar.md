@@ -1,7 +1,8 @@
-What is Kloudlite?
-Basic Concepts
+##### Introduction
+* What is Kloudlite?
+* Basic Concepts
 
-Getting Started
+##### Getting Started
 
 Platform
 
