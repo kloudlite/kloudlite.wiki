@@ -55,6 +55,9 @@ curl 'https://kl.kloudlite.io/kloudlite/kl!?select=kl' | bash
 kl auth login
 ```
 
+![kl login](https://github.com/user-attachments/assets/4ed36bed-81a1-470b-838b-49f9438a8662)
+
+
 For detailed guide you can refer to [kl repository](https://github.com/kloudlite/kl)
 
 ### Set Up Your Workspace
