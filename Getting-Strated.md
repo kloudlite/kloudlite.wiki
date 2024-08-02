@@ -37,6 +37,8 @@ reference.
 
 #### Once environment is created you can 
 - Create applications
+![create-app](https://github.com/user-attachments/assets/26e4bba4-2882-435c-a815-73c9f0771aa3)
+
 - Add configs and secrets
 
 ### Install Kloudlite CLI
