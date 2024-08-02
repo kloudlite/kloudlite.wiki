@@ -6,8 +6,6 @@ set up your workspace to access and intercept services of the environment.
 
 ## Quick start
 
-<br />
-
 ### Attach Your Cluster
 
 Attach your cluster in infrastructure section of Kloudlite dashboard by providing the cluster name and visibility.
@@ -24,7 +22,6 @@ it will come online.
 > **Important Note:** You need to have capability to run pods with [NetAdmin capililities](https://kubernetes.io/docs/tasks/configure-pod-container/security-context/) for kloudlite to 
 run wireguard and intercept services.
 
-<br />
 
 ### Create and Setup an Environment
 Create a new environment in Kloudlite by providing an environment name and the cluster 
@@ -35,8 +32,6 @@ reference.
 #### Once environment is created you can 
 - Create applications
 - Add configs and secrets
-
-<br />
 
 ### Install Kloudlite CLI
 Kloudlite CLI is a command line tool that allows you to interact with Kloudlite. 
@@ -55,8 +50,6 @@ kl auth login
 ```
 
 For detailed guide you can refer to [kl repository](https://github.com/kloudlite/kl)
-
-<br />
 
 ### Set Up Your Workspace
 
@@ -98,8 +91,6 @@ kl pkg add nvim
 
 > **Note:** You can search for available packages using `kl pkg search <package-name>` or from [nixhub.io](https://www.nixhub.io/)
 
-<br />
-
 ### Access & Intercept Environment
 
 As we have configured our workspace you can start and connect to your workspace
@@ -133,5 +124,3 @@ kl intercept stop
 ```
 
 **For more detailed explanation check reference guide [here](/reference-guide)**
-
-<br />
