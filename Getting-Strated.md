@@ -1,4 +1,3 @@
-# Getting Started
 This guide will help you get started with Kloudlite. 
 It will show you how to attach your cluster, create an environment, 
 set up your workspace to access and intercept services of the environment.
