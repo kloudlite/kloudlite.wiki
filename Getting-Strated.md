@@ -10,7 +10,8 @@ set up your workspace to access and intercept services of the environment.
 
 Attach your cluster in infrastructure section of Kloudlite dashboard by providing the cluster name and visibility.
 
-<img width="606" alt="attach-cluster-1" src="https://github.com/user-attachments/assets/9d52492d-4022-4496-b0aa-f11824493e9d">
+![area2](https://github.com/user-attachments/assets/0364a0ef-a4f0-4352-961d-3071f531b69e)
+
 
 Follow the instructions to attach the cluster
 
