@@ -1,11 +1,11 @@
-##### Introduction
+#### Introduction
 * What is Kloudlite?
 * Basic Concepts
 
 #### Getting Started
 
-##### Platform
+#### Platform
 
-##### Workspace
+#### Workspace
 
-##### Contribute
+#### Contribute
