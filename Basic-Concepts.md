@@ -1,7 +1,6 @@
 # Basic Concepts
 
-## Workspaces
-The Developer's Toolkit
+## Workspaces - The Developer's Toolkit
 
 A workspace is the collection of tools, configurations, and resources that a developer uses to write, test, and debug code. It includes everything needed to develop an application from the developer's perspective.
 
