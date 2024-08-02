@@ -70,6 +70,7 @@ mkdir kl-workspace
 cd kl-workspace
 kl init
 ```
+![kl init](https://github.com/user-attachments/assets/b0c48a28-d2a3-4443-8d2a-5d14274ff37f)
 
 You will be prompted to select kloudlite account and the default environment this workspace will connect to. Once selected, a `kl.yml` file with the environment details will be created.
 
