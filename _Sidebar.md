@@ -2,10 +2,10 @@
 * What is Kloudlite?
 * Basic Concepts
 
-##### Getting Started
+#### Getting Started
 
-Platform
+##### Platform
 
-Workspace
+##### Workspace
 
-Contribute
+##### Contribute
