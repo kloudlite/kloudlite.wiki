@@ -32,7 +32,8 @@ run wireguard and intercept services.
 Create a new environment in Kloudlite by providing an environment name and the cluster 
 reference.
 
-<img width="601" alt="create-environment" src="https://github.com/user-attachments/assets/ad6f9ce7-c8f1-40a8-8cf4-ca1132b3d0a7">
+![create-env](https://github.com/user-attachments/assets/046b9ff6-f187-4f57-8009-5d59866fddc6)
+
 
 #### Once environment is created you can 
 - Create applications
