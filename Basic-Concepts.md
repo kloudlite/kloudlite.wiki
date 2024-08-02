@@ -19,9 +19,10 @@ The primary purpose of a workspace is to provide a developer with a personalised
 
 An environment, on the other hand, is a set of dependent services and infrastructure that the application needs to run. It includes external systems and services that the application interacts with during its operation.
 
-#### Environment Components:
+#### Some example of components running in environment:
+- **Microservices:** All the applications like frontend, backend, which are dependent or required by current application.
 - **Databases:** Relational or NoSQL databases required for storing application data.
-- **APIs:** External or internal APIs that the application consumes.
+- **External APIs:** External or internal APIs that the application consumes.
 - **Messaging Services:** Queues or messaging systems like RabbitMQ or Kafka.
 - **External Services:** Third-party services such as authentication providers, payment gateways, or cloud storage.
 - **Network Configurations:** Networking settings and connections required to access these services.
